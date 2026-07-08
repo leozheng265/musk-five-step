@@ -2,6 +2,12 @@
 
 A [Claude Skill](https://docs.claude.com/en/docs/agents-and-tools/agent-skills/overview) that applies the 5-step engineering/design algorithm — popularized by Elon Musk — to anything you want to streamline, cut down, or rethink: a spec, a design, a product, an org process, or a personal workflow.
 
+## Background
+
+Musk laid out the five-step process in his 2021 [Starbase factory tour interview](https://www.youtube.com/watch?v=t705r8ICkRw) with Tim Dodd (Everyday Astronaut), describing it as a checklist he arrived at after making the same mistakes repeatedly at Tesla and SpaceX — most famously the over-automated Model 3 production line, where enormous effort went into building machines to speed up steps that, on inspection, shouldn't have existed at all. One battery-pack assembly step glued fiberglass mats between the pack and the floor pan; robots kept fumbling it and slowing the line. When someone finally asked *why* the mats were there, the noise-reduction team thought they were for fire safety and the fire-safety team thought they were for noise. Nobody needed them. The part was deleted, and with it the entire automation problem.
+
+That's the failure mode the algorithm exists to prevent, and it's why the steps are ordered the way they are. In Musk's words: *"Possibly the most common error of a smart engineer is to optimize a thing that should not exist."* Everyone's instinct — individuals and organizations alike — is to jump straight to steps 3–5, because optimizing and automating feel like progress. Questioning requirements and deleting parts feel like going backwards. The algorithm forces the uncomfortable subtraction work first.
+
 ## The algorithm
 
 The five steps, in strict order. The order is the point — each step assumes the previous ones are done:
@@ -20,6 +26,10 @@ Instead of explaining the method, the skill *runs* it: it walks your actual spec
 - "This deployment process feels over-engineered — what can we cut?"
 - "Which parts of this onboarding flow shouldn't exist?"
 - "How do I automate my weekly reporting?" *(the skill will first ask whether the report should exist at all)*
+
+## Why a skill instead of a prompt?
+
+You could paste the method into a prompt, but a skill makes it durable. [Agent Skills](https://docs.claude.com/en/docs/agents-and-tools/agent-skills/overview) are folders of instructions that Claude loads on demand: install once, and Claude recognizes when the algorithm applies — even when you don't name it — and holds the discipline the method depends on. That matters here more than for most methods, because the natural pull (yours and Claude's) is toward step 5: when someone asks "how do I automate X," the easy answer is an automation plan. The skill's job is to pull the conversation back to steps 1 and 2 first, ask who owns each requirement, propose deletions aggressive enough to overshoot, and only then optimize, accelerate, and automate what survives.
 
 ## Installation
 
