@@ -1,0 +1,19 @@
+{
+  "name": "musk-five-step",
+  "description": "Apply the 5-step engineering algorithm (make requirements less dumb, delete, simplify, accelerate, automate) to streamline designs, specs, processes, and workflows.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Youjia Zheng",
+    "email": "youjia.zheng265@gmail.com"
+  },
+  "homepage": "https://github.com/YOUR_GITHUB_USERNAME/musk-five-step",
+  "repository": "https://github.com/YOUR_GITHUB_USERNAME/musk-five-step",
+  "license": "MIT",
+  "keywords": [
+    "engineering",
+    "design-process",
+    "simplification",
+    "process-improvement",
+    "first-principles"
+  ]
+}

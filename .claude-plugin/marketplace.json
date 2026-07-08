@@ -1,0 +1,14 @@
+{
+  "name": "musk-five-step",
+  "owner": {
+    "name": "Youjia Zheng",
+    "email": "youjia.zheng265@gmail.com"
+  },
+  "plugins": [
+    {
+      "name": "musk-five-step",
+      "source": "./",
+      "description": "Apply the 5-step engineering algorithm (make requirements less dumb, delete, simplify, accelerate, automate) to streamline designs, specs, processes, and workflows."
+    }
+  ]
+}
