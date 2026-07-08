@@ -30,7 +30,7 @@ Copy the skill folder into your personal skills directory:
 **macOS / Linux:**
 
 ```bash
-git clone https://github.com/YOUR_GITHUB_USERNAME/musk-five-step.git
+git clone https://github.com/leozheng265/musk-five-step.git
 mkdir -p ~/.claude/skills
 cp -r musk-five-step/skills/musk-five-step ~/.claude/skills/
 ```
@@ -38,7 +38,7 @@ cp -r musk-five-step/skills/musk-five-step ~/.claude/skills/
 **Windows (PowerShell):**
 
 ```powershell
-git clone https://github.com/YOUR_GITHUB_USERNAME/musk-five-step.git
+git clone https://github.com/leozheng265/musk-five-step.git
 New-Item -ItemType Directory -Force "$env:USERPROFILE\.claude\skills" | Out-Null
 Copy-Item -Recurse musk-five-step\skills\musk-five-step "$env:USERPROFILE\.claude\skills\"
 ```
@@ -50,7 +50,7 @@ To install for a single project instead, copy it to `.claude/skills/` inside tha
 This repo doubles as a plugin marketplace. In Claude Code:
 
 ```
-/plugin marketplace add YOUR_GITHUB_USERNAME/musk-five-step
+/plugin marketplace add leozheng265/musk-five-step
 /plugin install musk-five-step@musk-five-step
 ```
 
